@@ -16,10 +16,9 @@ from sklearn.metrics import accuracy_score, precision_recall_fscore_support
 from models import MLP, SmallCNN, MediumCNN, DeepCNN, count_parameters
 from metrics import run_with_profiling
 
-# --- DRY-RUN (HIZLI TEST) AYARLARI ---
-SEEDS = [42]                    # Gerçek deney: [42, 101, 202, 303, 404]
-DATA_FRACTIONS = [0.2]          # Gerçek deney: [0.2, 0.4, 0.6, 0.8, 1.0]
-EPOCHS = 2                      # Gerçek deney: 10
+SEEDS = [42, 101, 202, 303, 404]
+DATA_FRACTIONS = [0.2, 0.4, 0.6, 0.8, 1.0]
+EPOCHS = 10
 BATCH_SIZE = 128
 LR = 0.001
 
