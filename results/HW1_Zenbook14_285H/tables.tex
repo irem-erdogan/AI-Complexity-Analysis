@@ -1,0 +1,16 @@
+% Otomatik Üretilen LaTeX Tablosu
+\begin{table*}[htbp]
+\centering
+\caption{ASUS Zenbook 14 (Core Ultra 9 285H) Donanımı Üzerinde Modellerin Performans, Süre, Bellek ve Enerji Profili (\%100 CIFAR-10, 5 Tekrar Ort. $\pm$ Std.)}
+\label{tab:hw1_results}
+\begin{tabular}{lrrrrrrr}
+\toprule
+\textbf{Model} & \textbf{Parametre} & \textbf{Accuracy (\%)} & \textbf{F1-Skoru (\%)} & \textbf{Eğitim (sn)} & \textbf{Enerji (kJ)} & \textbf{RAM (MB)} & \textbf{Çıkarım (J)} \\
+\midrule
+MLP & 1,707,274 & 52.99 $\pm$ 0.66 & 52.81 $\pm$ 0.60 & 89.3 $\pm$ 1.6 & 3.89 $\pm$ 0.06 & 656.9 $\pm$ 7.2 & 54.9 $\pm$ 4.7 \\
+SmallCNN & 268,650 & 69.94 $\pm$ 0.46 & 69.84 $\pm$ 0.48 & 162.6 $\pm$ 1.2 & 6.97 $\pm$ 0.05 & 663.2 $\pm$ 5.9 & 80.7 $\pm$ 5.9 \\
+MediumCNN & 2,193,674 & 76.76 $\pm$ 1.19 & 76.60 $\pm$ 1.29 & 828.7 $\pm$ 3.6 & 34.92 $\pm$ 0.17 & 929.4 $\pm$ 2.7 & 276.6 $\pm$ 3.2 \\
+DeepCNN & 2,659,402 & 83.17 $\pm$ 0.67 & 83.18 $\pm$ 0.75 & 1433.0 $\pm$ 130.5 & 60.36 $\pm$ 5.45 & 1028.5 $\pm$ 16.6 & 457.2 $\pm$ 54.0 \\
+\bottomrule
+\end{tabular}
+\end{table*}
