@@ -45,3 +45,29 @@ AI-Complexity-Analysis/
 │   └── comparison/           # Cross-hardware comparative plots (comp1, comp2) and LaTeX table
 ├── requirements.txt
 └── README.md
+```
+
+## 5. Reproduction Instructions
+
+1. **Install dependencies:**
+   ```bash
+   git clone [https://github.com/irem-erdogan/AI-Complexity-Analysis.git](https://github.com/irem-erdogan/AI-Complexity-Analysis.git)
+   cd AI-Complexity-Analysis
+   python -m venv venv
+   # Windows: venv\Scripts\activate  |  Linux/macOS: source venv/bin/activate
+   pip install -r requirements.txt
+   ```
+
+2. **Run benchmarks:**
+   ```bash
+   # CPU execution
+   python src/run_experiments.py --hardware_name HW1_CustomCPU --device cpu
+
+   # CUDA GPU execution
+   python src/run_experiments.py --hardware_name HW2_CustomGPU --device cuda
+   ```
+
+3. **Generate all publication figures (300 DPI PNG/PDF) and LaTeX tables:**
+   ```bash
+   python src/generate_plots.py
+   ```
